@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fit Verdict Checker</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="eyebrow">RESUME · JD · VERDICT</div>
+      <h1>Fit Verdict Checker</h1>
+      <p class="subtitle">
+        Paste a resume and a job description. Claude-style AI reads both and
+        gives you a clear verdict with reasons — not just a score.
+      </p>
+    </header>
+
+    <section class="input-grid">
+      <div class="field">
+        <label for="resume">RESUME</label>
+        <textarea id="resume" rows="10" placeholder="Paste resume text or skill list..."></textarea>
+      </div>
+      <div class="field">
+        <label for="jd">JOB DESCRIPTION</label>
+        <textarea id="jd" rows="10" placeholder="Paste job description text or required skills..."></textarea>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button id="analyzeBtn" class="btn-primary">Get verdict</button>
+      <button id="sampleBtn" class="btn-secondary">Load sample data</button>
+    </div>
+
+    <div id="errorBox" class="error hidden"></div>
+
+    <section id="results" class="results hidden">
+      <div id="verdictBadge" class="verdict-badge"></div>
+
+      <div class="reasons-block">
+        <div class="reasons-label">REASONS</div>
+        <ul id="reasonsList" class="reasons-list"></ul>
+      </div>
+    </section>
+  </div>
+
+  <script src="/static/js/script.js"></script>
+</body>
+</html>
